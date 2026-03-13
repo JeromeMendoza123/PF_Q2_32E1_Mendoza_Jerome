@@ -1,0 +1,6 @@
+@PF_Q2_32E1_Mendoza_Jerome_HostAddress = http://localhost:5161
+
+GET {{PF_Q2_32E1_Mendoza_Jerome_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
